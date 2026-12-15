@@ -1,5 +1,4 @@
 -- =====================================================
--- BAN 3083: Programming for Analytics
 -- Term Project: Northwind Traders
 -- Author: Krishita Patel
 -- Phase 1: SQL Data Extraction
