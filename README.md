@@ -166,7 +166,7 @@ northwind-traders-analytics/
 ├── charts/                         five charts (PNG)
 ├── results/                        key result tables (CSV) and formatted tables (HTML)
 ├── report/
-│   └── Patel_Northwind_Traders_Executive_Report.pdf
+│   └── Northwind_Traders_Executive_Report.pdf
 ├── Northwind_Term_Project.Rproj
 └── README.md
 ```
@@ -181,7 +181,7 @@ northwind-traders-analytics/
 
 ## Full Report
 
-The three-page executive report is in [report/Patel_Northwind_Traders_Executive_Report.pdf](report/Patel_Northwind_Traders_Executive_Report.pdf).
+The three-page executive report is in [report/Northwind_Traders_Executive_Report.pdf](report/Northwind_Traders_Executive_Report.pdf).
 
 ## Future Improvements
 
