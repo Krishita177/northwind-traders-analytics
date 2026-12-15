@@ -2,7 +2,6 @@
 # install.packages(c("tidyverse", "scales", "gt"))
 
 # ============================================================
-# BAN 3083: Programming for Analytics (R, SAS & SQL)
 # Term Project: Northwind Traders
 # Author: Krishita Patel
 # ============================================================
