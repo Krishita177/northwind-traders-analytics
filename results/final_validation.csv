@@ -1,0 +1,22 @@
+Validation_Check,Passed,Status
+All required variables exist,TRUE,PASS
+Original row count preserved,TRUE,PASS
+Expected cleaned column count,TRUE,PASS
+Expected unique order count,TRUE,PASS
+Expected product category count,TRUE,PASS
+Expected shipping carrier count,TRUE,PASS
+No duplicate records,TRUE,PASS
+No duplicate order-product combinations,TRUE,PASS
+No CSV parsing problems,TRUE,PASS
+All date conversions successful,TRUE,PASS
+All numeric quality checks passed,TRUE,PASS
+No missing discount classifications,TRUE,PASS
+No missing shipment classifications,TRUE,PASS
+Consistent order-level shipping information,TRUE,PASS
+Gross and net revenue reconciliation,TRUE,PASS
+Discount tier revenue reconciliation,TRUE,PASS
+Category revenue reconciliation,TRUE,PASS
+Category line-item reconciliation,TRUE,PASS
+Wide-format category count,TRUE,PASS
+Category revenue shares total 100 percent,TRUE,PASS
+Shipment status totals reconcile,TRUE,PASS

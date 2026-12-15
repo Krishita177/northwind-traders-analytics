@@ -1,0 +1,25 @@
+Validation_Check,Passed,Status
+Raw dataset row count,TRUE,PASS
+Raw dataset column count,TRUE,PASS
+Cleaned dataset row count,TRUE,PASS
+Cleaned dataset column count,TRUE,PASS
+No records removed,TRUE,PASS
+No duplicate order-product combinations,TRUE,PASS
+Unique order count,TRUE,PASS
+Product category count,TRUE,PASS
+Shipping carrier count,TRUE,PASS
+Valid discount classifications,TRUE,PASS
+Valid shipment classifications,TRUE,PASS
+Gross and net revenue reconciliation,TRUE,PASS
+Category revenue reconciliation,TRUE,PASS
+Order-level revenue reconciliation,TRUE,PASS
+Carrier revenue reconciliation,TRUE,PASS
+Shipment status reconciliation,TRUE,PASS
+Unique order-level records,TRUE,PASS
+Scatter plot observation count,TRUE,PASS
+Executive summary table created,TRUE,PASS
+Category revenue chart created,TRUE,PASS
+Promotional revenue chart created,TRUE,PASS
+Freight scatter plot created,TRUE,PASS
+Carrier late rate chart created,TRUE,PASS
+Carrier freight chart created,TRUE,PASS

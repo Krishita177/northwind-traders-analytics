@@ -1,0 +1,2 @@
+Original_Rows,Original_Columns,Cleaned_Rows,Cleaned_Columns,Records_Removed,Variables_Added,Unique_Orders,Unique_Customers,Unique_Products,Product_Categories,Shipping_Carriers,Earliest_Order_Date,Latest_Order_Date
+609283,17,609283,23,0,6,16282,93,77,8,3,2012-07-10,2023-10-28

@@ -1,0 +1,2 @@
+Total_Orders,Total_Line_Items,Total_Net_Revenue,Average_Order_Value,Median_Order_Value,Total_Freight,Average_Freight_Per_Order,Median_Freight_Per_Order,Minimum_Freight,Maximum_Freight,Freight_to_Revenue_Percentage,Average_Shipping_Days,Shipped_Orders,On_Time_Orders,Late_Orders,Unshipped_Orders,Late_Rate_Percentage,Average_Days_Late
+16282,609283,448386633.16949975,27538.793340468015,27013.56,4047470.5,248.58558530892964,245.25,10.25,587,0.9026742102880595,7.846196420884324,16261,12719,3542,21,21.782178217821784,7.3692828910220225

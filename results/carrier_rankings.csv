@@ -1,0 +1,4 @@
+ShipperName,On_Time_Performance_Rank,Freight_Rank,Shipping_Speed_Rank,Revenue_Rank,Order_Volume_Rank
+Federal Shipping,1,2,2,1,2
+United Package,2,1,1,2,1
+Speedy Express,3,3,3,3,3
