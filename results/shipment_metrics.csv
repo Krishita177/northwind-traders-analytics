@@ -1,0 +1,2 @@
+Total_Orders,Shipped_Orders,On_Time_Orders,Late_Orders,Unshipped_Orders,On_Time_Rate_Percentage,Late_Rate_Percentage,Late_Rate_All_Orders_Percentage,Unshipped_Rate_Percentage,Average_Shipping_Days_Order_Level
+16282,16261,12719,3542,21,78.21782178217822,21.782178217821784,21.75408426483233,0.1289767841788478,7.846196420884324
