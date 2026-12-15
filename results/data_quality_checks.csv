@@ -1,0 +1,18 @@
+Validation_Check,Invalid_Count
+Missing order IDs,0
+Missing product IDs,0
+Missing customer IDs,0
+Missing product categories,0
+Missing shipping carriers,0
+Missing unit prices,0
+Missing quantities,0
+Missing discounts,0
+Missing freight values,0
+Missing order dates,0
+Missing required dates,0
+Negative unit prices,0
+Zero or negative quantities,0
+Discounts outside 0 to 1,0
+Negative freight values,0
+Required date before order date,0
+Shipped date before order date,0
