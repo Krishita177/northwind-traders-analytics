@@ -181,7 +181,7 @@ northwind-traders-analytics/
 
 ## Full Report
 
-The three-page executive report is in [report/Northwind_Traders_Executive_Report.pdf](report/Northwind_Traders_Executive_Report.pdf).
+The three-page executive report is in [report/Northwind Traders Executive Report.pdf](report/Northwind%20Traders%20Executive%20Report.pdf).
 
 ## Future Improvements
 
